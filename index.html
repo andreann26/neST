@@ -1,0 +1,240 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaTech Solutions</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #142850;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #00c2ff;
+        }
+
+        /* Home Section */
+        .home {
+            height: 400px;
+            background: linear-gradient(120deg, #142850, #27496d);
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .home h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .home p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #00c2ff;
+            color: #142850;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* About Section */
+        .about {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #142850;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .about p {
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 60px 10%;
+            background-color: white;
+            text-align: center;
+        }
+
+        .services h2 {
+            color: #142850;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .service-box {
+            background-color: #f4f7fb;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .service-box h3 {
+            color: #142850;
+            margin-bottom: 15px;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #142850;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            margin: 12px;
+            font-size: 17px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #142850;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .home h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>NexaTech</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <h2>Welcome to NexaTech Solutions</h2>
+        <p>Innovative Technology Solutions for a Better Future</p>
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            NexaTech Solutions is a modern technology company
+            providing innovative digital services to businesses.
+            Our goal is to deliver reliable, creative and
+            high-quality technology solutions to our customers.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-box">
+                <h3>Web Development</h3>
+                <p>We create modern and responsive websites for businesses.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Digital Marketing</h3>
+                <p>We help businesses grow through digital marketing strategies.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>IT Consulting</h3>
+                <p>We provide smart technology solutions and IT support.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: info@nexatech.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: Kerala, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 NexaTech Solutions. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+```
